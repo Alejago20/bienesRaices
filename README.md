@@ -1,0 +1,2 @@
+Proyecto Inmobiliario Web
+Desarrollo de una página web moderna e impactante para el sector inmobiliario, construida con tecnologías de vanguardia. Utiliza React JS y Next.js para una estructura dinámica y eficiente del frontend, junto con Tailwind CSS como framework de estilos para lograr un diseño limpio, responsivo y altamente personalizable. Esta plataforma está pensada para ofrecer una experiencia de usuario fluida y visualmente atractiva.
