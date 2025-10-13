@@ -3,6 +3,8 @@
 import Link from "next/link"
 import { Transition } from "../Transition"
 import { dataProperties } from "./Properties.data"
+import { LiaStarSolid } from "react-icons/lia"
+import Image from "next/image"
 
 export function Properties() {
   return (
@@ -13,7 +15,14 @@ export function Properties() {
         className="shadow-light hover:shadown-xl rounded-2xl transition-all duration-300 cursor-pointer">
             <div className="relative -z-[1]">
             <div className="relative">
-            <div className="absolute flex items-center px-2 py-1 rounded-lg bg-slate-50 top-2 right-2 text-secondary"></div>
+            <div className="absolute flex items-center px-2 py-1 rounded-lg bg-slate-50 top-2 right-2 text-secondary">
+
+              <LiaStarSolid/>
+              <span className="ml-1 font-semibold" >{star}</span>
+            </div>
+            <Image src={`/assets/properties/${image}`} alt="Location" width={150} height={150}
+            className="object-cover w-full max-h-full h-[200px] rounded-2xl"/>
+
             </div>
              
             </div>
