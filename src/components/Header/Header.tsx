@@ -13,7 +13,7 @@ export function Header() {
     <div className="container mx-auto my-5">
       <div className="flex items-center justify-between px-5 md:px-0">
         <Link href="/">
-          <h1 className="font-medium text-3xl ml-2
+          <h1 className="font-medium text-3xl ml-2 flex justify-center
           ">DꙨMꙨS</h1>
         </Link>
 
@@ -25,20 +25,20 @@ export function Header() {
         <Navbar openMobileMenu={openMobileMenu} />
 
         <div className="flex items-center gap-2 md:gap-5">
-          <Link
+          {/* <Link
             href="tel:6252532532"
             className="flex items-center gap-4 cursor-pointer"
           >
             <BsTelephone />
             <span className="hidden md:block">+57 345 644 33 22</span>
-          </Link>
+          </Link> */}
 
-          <Link
+        {/*   <Link
             href="/login"
             className="px-3 py-2 text-white rounded-lg bg-secondary hover:bg-black"
           >
             Login
-          </Link>
+          </Link> */}
         </div>
       </div>
     </div>
